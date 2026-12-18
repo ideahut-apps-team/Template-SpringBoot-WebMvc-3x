@@ -428,7 +428,6 @@
 						<buildArg>-J-XX:-UseParallelGC</buildArg>
     					<buildArg>-J-XX:+UseG1GC</buildArg>
 						<buildArg>-J-Xmx7680m</buildArg>
-						<buildArg>-R:MaxHeapSize=512m</buildArg>
 						<buildArg>--parallelism=4</buildArg> <!-- sesuaikan dengan jumlah processor yang tersedia, disarankan tidak dipakai semua !-->
 						<buildArg>--verbose</buildArg>
           				<buildArg>-H:+ReportExceptionStackTraces</buildArg>
