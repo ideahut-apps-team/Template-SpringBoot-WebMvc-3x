@@ -14,7 +14,6 @@ import org.springframework.context.annotation.ImportRuntimeHints;
 
 import lombok.extern.slf4j.Slf4j;
 import net.ideahut.springboot.helper.NativeImageHelper;
-import net.ideahut.springboot.module.ModuleApi;
 import net.ideahut.springboot.object.SetString;
 import net.ideahut.springboot.serializer.DataMapperBinarySerializer;
 import net.ideahut.springboot.serializer.HessianBinarySerializer;
@@ -68,7 +67,6 @@ public class NativeConfig {
 		));
 		
 		Set<Class<?>> classes = new LinkedHashSet<>(NativeImageHelper.convertToClasses(names));
-		NativeImageHelper.addToClasses(classes, true, ModuleApi.getDefaultApiRoleGates().toArray(new Class<?>[0]));
 		NativeImageHelper.addToClasses(classes, true,
 			DataMapperBinarySerializer.class,
 			JdkBinarySerializer.class,
